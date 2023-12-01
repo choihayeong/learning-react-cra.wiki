@@ -132,7 +132,7 @@ function App() {
 - 초기에 `I want to subscribe 😍` 버튼을 누르면 getSubscribeList() 함수 실행. (SubscriptionArea 컴포넌트 렌더링)
 - `I want to unsubscribe :(` 버튼을 누르면 clear() 함수만 실행. (SubscriptionArea 컴포넌트 사라짐)
 
-### useRef() : DOM Element 참조
+## useRef() : DOM Element 참조
 - 일반적인 DOM Element 참조 : App.js에 다음과 같이 임포트
 ```javascript
 // App.js
