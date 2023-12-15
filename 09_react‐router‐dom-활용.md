@@ -1,7 +1,7 @@
 # react-router-dom 활용
 - index.js에 다음과 같이 import
 ```javascript
-import { createBrowserRouter, RouterProvide } from 'react-router-dom';
+import { createBrowserRouter, RouterProvider } from 'react-router-dom';
 import Home from './routes/Home';
 
 const router = createBrowserRouter([
